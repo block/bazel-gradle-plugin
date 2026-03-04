@@ -1,0 +1,9 @@
+load("@rules_jvm_external//:defs.bzl", "java_export")
+
+java_export(
+    name = "lib",
+    maven_coordinates = "com.squareup:example:1.0.0",
+    runtime_deps = [
+        "//lib/src/main/kotlin/com/squareup/example/lib",
+    ],
+)

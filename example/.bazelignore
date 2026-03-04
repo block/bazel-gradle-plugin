@@ -1,0 +1,5 @@
+.gradle
+.kotlin
+build
+lib/build
+dependent/build

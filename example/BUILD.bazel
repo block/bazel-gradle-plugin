@@ -1,0 +1,7 @@
+# Simple test target that creates a text file
+genrule(
+    name = "test_output",
+    outs = ["test_output.txt"],
+    cmd = "echo 'Hello from Bazel!' > $@",
+)
+

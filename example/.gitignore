@@ -1,0 +1,5 @@
+.gradle
+.ijwb
+build
+.kotlin
+/bazel-*
